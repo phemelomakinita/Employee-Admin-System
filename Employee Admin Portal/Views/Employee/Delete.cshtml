@@ -1,0 +1,34 @@
+﻿@model Employee_Admin_Portal.Models.Employee
+
+@{
+
+    ViewData["Title"] = "Delete Employee";
+
+}
+<h2>Delete Employee</h2>
+<div class="alert alert-danger">
+    <h4>Are you sure you want to delete this employee?</h4>
+</div>
+<div class="card">
+    <div class="card-body">
+        <p><strong>First Name:</strong> @Model.FirstName</p>
+        <p><strong>Last Name:</strong> @Model.LastName</p>
+        <p><strong>Email:</strong> @Model.Email</p>
+        <p><strong>Department:</strong> @Model.Department</p>
+        <p><strong>Salary:</strong> @Model.Salary</p>
+    </div>
+</div>
+<br />
+<form asp-action="Delete">
+    <input type="hidden" asp-for="Id" />
+    <button type="submit" class="btn btn-danger">
+
+        Delete Employee
+    </button>
+    <a asp-action="Index" class="btn btn-secondary">
+
+        Cancel
+    </a>
+</form>
+
+ 
