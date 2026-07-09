@@ -30,7 +30,7 @@ namespace Employee_Admin_Portal.Models
         public string Department { get; set; } = string.Empty;
 
         [Required]
-        [Range(0, 1000)]
+        [Range(0, 100000)]
         [DataType(DataType.Currency)]
         public decimal Salary { get; set; }
 
